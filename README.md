@@ -27,3 +27,20 @@ curl -X POST "https://api.apify.com/v2/acts/flymilkbear~meta-ad-library-cost-cap
 - [How to Scrape Facebook & Meta Ad Library Without Surprise $27+ Bills](https://flymilkbear.com/blog/facebook-ad-library-scraper-cost-capped-2026)
 - [Zero-Bounce MX-Verified B2B Email Enrichment Guide](https://flymilkbear.com/blog/mx-verified-b2b-email-enricher-zero-bounce-2026)
 - [Scrape Greenhouse, Lever, Ashby & Workable Jobs With 0% 403 Blocks](https://flymilkbear.com/blog/4-ats-global-job-api-greenhouse-lever-ashby-workable-2026)
+
+## Claude Desktop / Cursor MCP Server Setup
+
+All 3 Actors also work directly inside **Claude Desktop, Cursor, Windsurf, or ChatGPT** via Apify's official MCP server (with **Adaptive Cost: `$0` on empty/blocked/duplicate rows** and Apify's `$5/mo` free tier):
+
+```json
+{
+  "mcpServers": {
+    "apify-cost-capped-stack": {
+      "url": "https://mcp.apify.com/?tools=flymilkbear/meta-ad-library-cost-capped-scraper,flymilkbear/fast-website-email-social-contact-enricher,flymilkbear/startup-ats-hiring-signal-lead-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
